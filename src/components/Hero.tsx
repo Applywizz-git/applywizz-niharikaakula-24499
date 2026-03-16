@@ -88,7 +88,7 @@ const Hero = () => {
                     </Button>
                   </Link>
                   <a
-                    href="/resume.pdf"
+                    href="/niharika-resume.pdf"
                     download
                     className="flex-1"
                   >

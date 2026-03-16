@@ -256,7 +256,7 @@ const Header = () => {
           <div className="flex items-center gap-6">
             {/* Resume Download */}
             <a
-              href="/resume.pdf"
+              href="/niharika-resume.pdf"
               download
               className="px-6 py-2.5 rounded-full glass-premium flex items-center gap-2 hover:scale-105 transition-all duration-300 group shadow-glow-sm"
             >
@@ -327,7 +327,7 @@ const Header = () => {
                 transition={{ delay: navLinks.length * 0.1 }}
               >
                 <a
-                  href="/resume.pdf"
+                  href="/niharika-resume.pdf"
                   download
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="flex items-center gap-4 text-3xl font-heading text-accent hover:text-primary transition-colors cursor-pointer"
