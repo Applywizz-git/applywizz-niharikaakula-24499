@@ -5,28 +5,56 @@ const Skills = () => {
   const [hoveredSkill, setHoveredSkill] = useState<string | null>(null);
 
   const topSkills = [
-    { name: 'Microservices Architecture', level: 95, color: 'hsl(var(--accent))' },
-    { name: 'Java Full Stack (Spring/React)', level: 92, color: 'hsl(var(--accent-secondary))' },
-    { name: 'Cloud Native (AWS/GCP)', level: 90, color: 'hsl(var(--accent))' },
-    { name: 'Event Driven Systems (Kafka)', level: 88, color: 'hsl(var(--accent-secondary))' },
+    { name: 'Java Full Stack Development', level: 98, color: 'hsl(var(--accent))' },
+    { name: 'Microservices & Distributed Systems', level: 95, color: 'hsl(var(--accent-secondary))' },
+    { name: 'Cloud Native & DevOps (AWS/GCP)', level: 92, color: 'hsl(var(--accent))' },
+    { name: 'Event-Driven Architecture', level: 90, color: 'hsl(var(--accent-secondary))' },
   ];
 
   const skillCategories = [
     {
-      title: 'Backend & APIs',
-      skills: ['Java 8-17', 'Spring Boot', 'Spring Security', 'Hibernate', 'RESTful APIs', 'GraphQL'],
+      title: 'Programming Languages',
+      skills: ['Java (8–17)', 'JavaScript (ES6+)', 'TypeScript', 'SQL'],
+    },
+    {
+      title: 'Backend Development',
+      skills: ['Spring Boot', 'Spring Framework', 'Spring MVC', 'Spring Security', 'Spring Data JPA', 'Hibernate ORM', 'Spring Cloud', 'Spring Cloud Config', 'Service Discovery', 'API Gateway', 'Microservices Architecture', 'Distributed Systems', 'RESTful API', 'API Versioning', 'GraphQL APIs', 'gRPC', 'WebSocket'],
     },
     {
       title: 'Frontend Development',
-      skills: ['React.js', 'Angular', 'TypeScript', 'HTML5', 'CSS3', 'Bootstrap'],
+      skills: ['React.js', 'Angular', 'TypeScript', 'HTML5', 'CSS3', 'Bootstrap', 'Responsive Web Design', 'SPA', 'REST API Integration', 'UI Component Development'],
     },
     {
-      title: 'Cloud & Infrastructure',
-      skills: ['AWS (EKS, RDS, S3)', 'GCP (Compute, Pub/Sub)', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD'],
+      title: 'Databases & Caching',
+      skills: ['PostgreSQL', 'MySQL', 'Oracle Database', 'Cloud SQL', 'Redis Caching', 'Database Indexing', 'Query Optimization'],
     },
     {
-      title: 'Data & Messaging',
-      skills: ['PostgreSQL', 'MySQL', 'Oracle', 'Redis', 'Apache Kafka', 'RabbitMQ'],
+      title: 'Messaging & Streaming',
+      skills: ['Apache Kafka', 'RabbitMQ', 'Google Cloud Pub/Sub', 'Event-Driven Architecture', 'Asynchronous Messaging'],
+    },
+    {
+      title: 'Cloud Platforms',
+      skills: ['AWS (EC2, Lambda, RDS, S3, EKS)', 'Google Cloud Platform (Compute, SQL, Pub/Sub, Build)', 'CloudWatch'],
+    },
+    {
+      title: 'DevOps & Containerization',
+      skills: ['Docker', 'Kubernetes', 'Terraform', 'CI/CD Pipelines', 'GitHub Actions', 'GitLab CI/CD', 'Infrastructure as Code'],
+    },
+    {
+      title: 'Security & API Design',
+      skills: ['OpenAPI / Swagger', 'OAuth2', 'JWT Authentication', 'SAML', 'API Gateway', 'Service-to-Service Security'],
+    },
+    {
+      title: 'Observability & Monitoring',
+      skills: ['Prometheus', 'Grafana', 'ELK Stack', 'OpenTelemetry', 'Jaeger', 'AWS CloudWatch'],
+    },
+    {
+      title: 'Testing & Quality',
+      skills: ['JUnit', 'Mockito', 'Testcontainers', 'WireMock', 'Pact', 'Unit Testing', 'Integration Testing', 'TDD', 'Code Reviews'],
+    },
+    {
+      title: 'Development Practices',
+      skills: ['Agile/Scrum', 'Object-Oriented Design', 'SOLID Principles', 'Design Patterns'],
     },
   ];
 

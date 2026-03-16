@@ -4,5 +4,5 @@ import "./index.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
 
-// niharika-data-migration-trigger-v1
+// niharika-skills-update-trigger-v2
 
