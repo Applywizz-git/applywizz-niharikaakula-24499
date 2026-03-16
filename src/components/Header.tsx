@@ -231,7 +231,7 @@ const Header = () => {
           {/* Brand Logo */}
           <Link to="hero" smooth duration={800} className="cursor-pointer group flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500">
-              <span className="text-primary-foreground font-serif font-bold text-2xl">P</span>
+              <span className="text-primary-foreground font-serif font-bold text-2xl">N</span>
             </div>
           </Link>
 

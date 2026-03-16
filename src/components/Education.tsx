@@ -112,12 +112,20 @@ const Education = () => {
 
   const education = [
     {
-      degree: 'Master of Science in AI & Computer Science',
-      institution: 'Southern Illinois University Edwardsville',
-      location: 'Edwardsville, IL',
+      degree: 'Master of Science in Computer & Information Science',
+      institution: 'Sacred Heart University',
+      location: 'Fairfield, CT',
       period: 'Graduate',
       icon: GraduationCap,
       color: 'hsl(var(--primary))',
+    },
+    {
+      degree: 'Bachelor of Tech in Electronics & Communication',
+      institution: 'JNTUH College of Engineering',
+      location: 'Hyderabad, India',
+      period: 'Undergraduate',
+      icon: School,
+      color: 'hsl(var(--accent))',
     }
   ];
 

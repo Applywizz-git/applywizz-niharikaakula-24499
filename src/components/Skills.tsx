@@ -5,28 +5,28 @@ const Skills = () => {
   const [hoveredSkill, setHoveredSkill] = useState<string | null>(null);
 
   const topSkills = [
-    { name: 'Cloud Data Engineering', level: 95, color: 'hsl(var(--accent))' },
-    { name: 'Distributed Processing (Spark)', level: 92, color: 'hsl(var(--accent-secondary))' },
-    { name: 'Workflow Orchestration', level: 90, color: 'hsl(var(--accent))' },
-    { name: 'Lakehouse Architecture', level: 88, color: 'hsl(var(--accent-secondary))' },
+    { name: 'Microservices Architecture', level: 95, color: 'hsl(var(--accent))' },
+    { name: 'Java Full Stack (Spring/React)', level: 92, color: 'hsl(var(--accent-secondary))' },
+    { name: 'Cloud Native (AWS/GCP)', level: 90, color: 'hsl(var(--accent))' },
+    { name: 'Event Driven Systems (Kafka)', level: 88, color: 'hsl(var(--accent-secondary))' },
   ];
 
   const skillCategories = [
     {
-      title: 'Cloud Platforms',
-      skills: ['AWS (Glue, EMR, Athena)', 'Azure (ADF, Synapse)', 'Databricks', 'S3 / ADLS Gen2', 'Lambda', 'Snowflake'],
+      title: 'Backend & APIs',
+      skills: ['Java 8-17', 'Spring Boot', 'Spring Security', 'Hibernate', 'RESTful APIs', 'GraphQL'],
     },
     {
-      title: 'Data Processing',
-      skills: ['Python', 'PySpark', 'Apache Spark', 'SQL', 'ETL / ELT', 'Batch & Streaming'],
+      title: 'Frontend Development',
+      skills: ['React.js', 'Angular', 'TypeScript', 'HTML5', 'CSS3', 'Bootstrap'],
     },
     {
-      title: 'Architecture & Streaming',
-      skills: ['Lakehouse', 'Apache Iceberg', 'Apache Kafka', 'Event Hub', 'Medallion Architecture', 'Data Modeling'],
+      title: 'Cloud & Infrastructure',
+      skills: ['AWS (EKS, RDS, S3)', 'GCP (Compute, Pub/Sub)', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD'],
     },
     {
-      title: 'DevOps & DataOps',
-      skills: ['Terraform', 'Airflow', 'Docker', 'Git', 'CI/CD Pipelines', 'Splunk / DynaTrace'],
+      title: 'Data & Messaging',
+      skills: ['PostgreSQL', 'MySQL', 'Oracle', 'Redis', 'Apache Kafka', 'RabbitMQ'],
     },
   ];
 

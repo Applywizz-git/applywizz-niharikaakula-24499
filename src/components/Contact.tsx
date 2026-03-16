@@ -27,9 +27,9 @@ const Contact = () => {
   const [isSending, setIsSending] = useState(false);
 
   const contactInfo = [
-    { icon: Mail, label: 'Email', value: 'preethi.reddy.rav@gmail.com', href: 'mailto:preethi.reddy.rav@gmail.com' },
-    { icon: Phone, label: 'Phone', value: '+1 (470) 747-2860', href: 'tel:+14707472860' },
-    { icon: MapPin, label: 'Location', value: 'Aubrey, TX', href: null },
+    { icon: Mail, label: 'Email', value: 'nakula9959@gmail.com', href: 'mailto:nakula9959@gmail.com' },
+    { icon: Phone, label: 'Phone', value: '+1 (203) 668-3539', href: 'tel:+12036683539' },
+    { icon: MapPin, label: 'Location', value: 'Scottsdale, AZ', href: null },
   ];
 
   const handleSubmit = async (e: React.FormEvent) => {

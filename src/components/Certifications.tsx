@@ -7,40 +7,34 @@ const Certifications = () => {
 
   const certifications = [
     {
-      title: 'AWS Certified Data Engineer',
-      issuer: 'AWS - Associate (DEA-C01)',
-      description: 'Validation of skills in data ingestion, transformation, and security on AWS.',
-      icon: Cloud,
+      title: 'Java Programming & Software Engineering',
+      issuer: 'Coursera',
+      description: 'Foundational principles of Java programming and software design patterns.',
+      icon: Binary,
     },
     {
-      title: 'IBM Data Engineering',
+      title: 'Spring Framework Specialization',
       issuer: 'Coursera',
-      description: 'Professional certificate covering data engineering fundamentals and hands-on projects.',
-      icon: Database,
-    },
-    {
-      title: 'Azure Data Engineer',
-      issuer: 'Coursera',
-      description: 'Professional certificate for designing and implementing data solutions on Azure.',
-      icon: Zap,
-    },
-    {
-      title: 'AWS Data Engineering & ML',
-      issuer: 'Coursera',
-      description: 'Foundational certification for data pipelines and machine learning on AWS.',
+      description: 'Advanced expertise in Spring Core, MVC, and enterprise integration patterns.',
       icon: Cpu,
     },
     {
-      title: 'DevOps on AWS Specialization',
+      title: 'Microservices with Spring Boot',
       issuer: 'Coursera',
-      description: 'Expertise in Infrastructure as Code and automated delivery pipelines.',
+      description: 'Designing and deploying cloud-native microservices using Spring Boot and Spring Cloud.',
+      icon: Zap,
+    },
+    {
+      title: 'Full-Stack Development with React',
+      issuer: 'Coursera',
+      description: 'Building modern responsive web applications using React and Hooks.',
       icon: Globe,
     },
     {
-      title: 'Data Warehousing for BI',
-      issuer: 'Coursera',
-      description: 'Specialization in data warehouse design and business intelligence analytics.',
-      icon: LineChart,
+      title: 'DevOps & Continuous Delivery',
+      issuer: 'LinkedIn Learning',
+      description: 'Implementing CI/CD pipelines and DevOps best practices for automated software release.',
+      icon: Award,
     },
   ];
 

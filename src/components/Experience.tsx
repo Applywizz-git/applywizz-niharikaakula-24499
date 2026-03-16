@@ -162,49 +162,49 @@ const Experience = () => {
 
   const experiences = [
     {
-      title: "Senior Cloud Data Engineer",
-      company: "McKinsey & Company",
-      period: "Jul 2022 - Present",
+      title: "Software Engineer",
+      company: "Jenius Bank",
+      period: "Oct 2023 - Present",
       responsibilities: [
-        "Architected AWS cloud data pipelines using AWS Glue, PySpark, and Amazon S3 to ingest enterprise datasets from Salesforce and operational systems, loading curated data into Snowflake and PostgreSQL.",
-        "Engineered distributed ETL pipelines on Apache Spark and Amazon EMR to process multi-terabyte datasets, improving batch processing throughput by 35%.",
-        "Implemented lakehouse architecture using Apache Iceberg with AWS Athena and Spark to support ACID transactions, improving analytical query performance by 40%.",
-        "Automated complex data workflows using Apache Airflow for orchestration of 60+ ETL pipelines, significantly reducing manual operations.",
-        "Collaborated with platform engineers to design Bronze-Silver-Gold data layers, improving dataset reliability and enabling governed data access.",
-        "Developed real-time streaming pipelines using Apache Kafka, and engineered an enterprise search pipeline integrating Snowflake with GPT-4, LangChain, and vector embeddings.",
-        "Standardized AWS infrastructure deployments using Terraform, Docker, and CI/CD pipelines, reducing environment provisioning time by 45%."
+        "Engineered distributed Java 17 Spring Boot microservices using Spring Cloud service discovery and API Gateway routing, increasing payment processing capacity by 30%.",
+        "Configured Apache Kafka event streaming pipelines to process transaction events, enabling reliable processing of 5M+ daily financial transactions.",
+        "Designed versioned REST APIs and microservice service contracts using Spring MVC and Spring Security for scalable account and transaction services.",
+        "Implemented OAuth2 and JWT security with API Gateway integration to secure service-to-service communication.",
+        "Deployed containerized banking services using Docker and Kubernetes on AWS EKS, improving platform availability by 35%.",
+        "Automated build and deployment workflows using Maven, GitHub Actions, and Terraform, reducing turnaround time by 40%."
       ],
       technologies: [
-        "AWS Glue", "PySpark", "Snowflake", "Apache Iceberg", "Airflow", "Terraform", "Kafka", "GPT-4"
+        "Java 17", "Spring Boot", "Kafka", "AWS EKS", "Terraform", "PostgreSQL", "Redis"
       ]
     },
     {
-      title: "Data Engineer",
-      company: "Spectrum",
-      period: "Nov 2021 - Jul 2022",
+      title: "Java Full Stack Developer",
+      company: "Capital-Soft Tech Inc",
+      period: "May 2023 - Sep 2023",
       responsibilities: [
-        "Designed scalable batch and incremental ingestion pipelines using Azure Data Factory and ADLS Gen2 to process telecom network and customer usage datasets.",
-        "Developed transformation workflows in Azure Synapse Analytics and Databricks using SQL and partitioning strategies for analytics-ready datasets.",
-        "Built near-real-time streaming pipelines using Azure Event Hub and Service Bus to capture network telemetry events.",
-        "Implemented automated data quality validation frameworks to detect schema drift and missing records, reducing reliability issues by 25%.",
-        "Optimized complex SQL transformations and incremental load pipelines, improving query execution performance by 30%."
+        "Developed procurement workflow services using Java 11, Spring Boot, and Hibernate, increasing invoice processing throughput by 30%.",
+        "Built responsive procurement dashboards using Angular, React, and REST API integration patterns for real-time vendor management.",
+        "Designed versioned REST and GraphQL APIs using Spring Data JPA, reducing redundant API calls and improving performance by 25%.",
+        "Implemented event-driven messaging architecture using RabbitMQ and Apache Camel for asynchronous purchase order processing.",
+        "Introduced automated integration testing using JUnit, Mockito, and Testcontainers, reducing production defects by 35%."
       ],
       technologies: [
-        "Azure Data Factory", "Synapse", "Databricks", "ADLS Gen2", "Event Hub", "SQL", "Azure Monitor"
+        "Java 11", "Spring Boot", "React", "Angular", "RabbitMQ", "GraphQL", "Oracle SQL"
       ]
     },
     {
-      title: "Big Data Engineer",
-      company: "Techsource Emerging Info Technologies",
-      period: "Jan 2020 - Dec 2020",
+      title: "Associate Software Developer",
+      company: "Innovation Technology Ecom",
+      period: "Jan 2020 - Dec 2021",
       responsibilities: [
-        "Developed large-scale Hadoop ingestion pipelines using HDFS, Hive, and Sqoop for integrating relational database records into centralized analytics environments.",
-        "Implemented distributed data transformation workflows using MapReduce and Hive to process high-volume financial datasets.",
-        "Optimized Hive table performance through partitioning, bucketing, and ORC/Parquet storage formats, improving query performance by 30%.",
-        "Built enterprise ETL workflows using SSIS and SQL Server, automating batch data integration from multiple operational systems."
+        "Developed insurance policy lifecycle services using Java and Spring Boot, improving processing efficiency and reducing release turnaround by 60%.",
+        "Built Angular-based agent dashboards integrated with Spring Boot REST APIs for real-time policy tracking and claims updates.",
+        "Integrated external underwriting and credit verification providers using Spring MVC REST APIs, reducing manual verification effort by 30%.",
+        "Refactored legacy monolithic services into Spring Boot microservices following SOLID principles, improving modularity and deployment speed.",
+        "Implemented asynchronous messaging using Google Cloud Pub/Sub for policy status updates between underwriting systems and agent portals."
       ],
       technologies: [
-        "Hadoop", "Hive", "Sqoop", "MapReduce", "SQL Server", "SSIS", "HDFS"
+        "Java", "Spring Boot", "Angular", "MySQL", "Google Cloud", "Pub/Sub", "Hibernate"
       ]
     }
   ];

@@ -25,7 +25,7 @@ const Footer = () => {
   const socialLinks = [
     { icon: Linkedin, href: '#', label: 'LinkedIn' },
     { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Mail, href: 'mailto:preethi.reddy.rav@gmail.com', label: 'Email' },
+    { icon: Mail, href: 'mailto:nakula9959@gmail.com', label: 'Email' },
   ];
 
   return (
@@ -44,7 +44,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="text-5xl font-heading text-accent italic tracking-tighter"
           >
-            PR
+            NA
           </motion.div>
 
           {/* Social Links */}

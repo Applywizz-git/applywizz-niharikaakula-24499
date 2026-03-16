@@ -20,16 +20,16 @@ const Hero = () => {
               className="lg:col-span-8"
             >
               <h1 className="text-7xl md:text-[11rem] font-heading font-medium tracking-tighter leading-none text-foreground mb-8">
-                PREETHI <br /> RAVULA
+                NIHARIKA <br /> AKULA
               </h1>
               <div className="flex items-center gap-6">
-                <span className="text-2xl md:text-3xl font-heading text-accent italic">Cloud Data Engineer.</span>
+                <span className="text-2xl md:text-3xl font-heading text-accent italic">Java Full Stack Engineer.</span>
                 <div className="h-px w-24 bg-accent/30" />
               </div>
               <div className="mt-8 max-w-2xl">
                 <p className="text-2xl md:text-3xl font-heading text-foreground/90 leading-snug">
-                  Architecting Scalable Data Platforms. <br />
-                  Designing Distributed Pipelines.
+                  Designing Scalable Microservices. <br />
+                  Building Distributed Web Applications.
                 </p>
               </div>
             </motion.div>
@@ -46,7 +46,7 @@ const Hero = () => {
                 <div className="relative h-full w-full rounded-[4rem] overflow-hidden glass-premium p-4">
                   <img
                     src="/preethi_profile.jpg"
-                    alt="Preethi Ravula"
+                    alt="Niharika Akula"
                     className="w-full h-full object-cover rounded-[3rem] grayscale hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100"
                   />
                 </div>
@@ -55,7 +55,7 @@ const Hero = () => {
           </div>
 
           <div className="grid lg:grid-cols-12 gap-8 items-stretch">
-            {/* Left Card: Data Engineering */}
+            {/* Left Card: Java Full Stack */}
             <motion.div
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
@@ -66,25 +66,25 @@ const Hero = () => {
                 <div className="relative h-64 rounded-[2.5rem] overflow-hidden mb-8">
                   <img
                     src="/data_infrastructure_hero.png"
-                    alt="Data Infrastructure"
+                    alt="Microservices Architecture"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                   <div className="absolute top-6 left-6 flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/10">
-                    <Database className="w-3.5 h-3.5 text-white" />
-                    <span className="text-[9px] font-bold text-white uppercase tracking-widest">Cloud Infra</span>
+                    <Cpu className="w-3.5 h-3.5 text-white" />
+                    <span className="text-[9px] font-bold text-white uppercase tracking-widest">Stack Expertise</span>
                   </div>
                 </div>
                 <h3 className="text-3xl font-heading mb-4 leading-tight uppercase tracking-tight text-foreground">
-                  Scaling <span className="text-accent italic">Data Architecture.</span>
+                  Architecting <span className="text-accent italic">Cloud Microservices.</span>
                 </h3>
                 <p className="text-muted-foreground mb-8 leading-relaxed font-light flex-grow">
-                  Specializing in AWS, Azure, PySpark, and distributed processing to build enterprise-scale data platforms.
+                  Specializing in Java (8-17), Spring Boot, React, and Cloud-Native deployments on AWS/GCP with Docker and Kubernetes.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 mt-auto">
                   <Link to="projects" smooth duration={800} className="flex-1">
                     <Button className="w-full bg-accent text-white h-16 rounded-2xl hover:shadow-glow transition-all font-bold uppercase tracking-[0.2em] text-[10px]">
-                      See Platforms <ArrowRight className="ml-2 w-4 h-4" />
+                      View Projects <ArrowRight className="ml-2 w-4 h-4" />
                     </Button>
                   </Link>
                   <a
@@ -114,11 +114,11 @@ const Hero = () => {
                 </h3>
                 <ul className="space-y-10">
                   {[
-                    { icon: Cpu, label: 'Cloud Engineering', desc: 'AWS & Azure' },
-                    { icon: Database, label: 'ETL Pipelines', desc: 'Glue & Airflow' },
-                    { icon: Terminal, label: 'Data Processing', desc: 'Spark & PySpark' },
-                    { icon: Brain, label: 'Lakehouse', desc: 'Apache Iceberg' },
-                    { icon: MessageSquare, label: 'Streaming', desc: 'Kafka & Event Hub' }
+                    { icon: Cpu, label: 'Backend Development', desc: 'Java & Spring Boot' },
+                    { icon: MessageSquare, label: 'Event Streaming', desc: 'Kafka & RabbitMQ' },
+                    { icon: Terminal, label: 'DevOps / Cloud', desc: 'Docker & AWS/GCP' },
+                    { icon: Brain, label: 'Frontend Engine', desc: 'React & Angular' },
+                    { icon: Database, label: 'Data Management', desc: 'PostgreSQL & MySQL' }
                   ].map((skill, i) => (
                     <li key={i} className="flex items-center gap-6 group">
                       <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center group-hover:bg-accent group-hover:text-white transition-all duration-500">
@@ -133,6 +133,7 @@ const Hero = () => {
                 </ul>
               </div>
             </motion.div>
+
 
             {/* Right: Floating Iridescent Blob */}
             <motion.div

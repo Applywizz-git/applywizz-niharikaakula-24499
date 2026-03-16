@@ -10,18 +10,18 @@ import 'swiper/css/pagination';
 const Projects = () => {
   const projects = [
     {
-      title: 'AI Chatbot Platform',
-      subtitle: 'Conversational Data Interface',
+      title: 'Real-Time Payment Processing Platform',
+      subtitle: 'Distributed Financial Systems',
       image: '/ai_chatbot_project.png',
-      description: 'Developed a conversational chatbot using Microsoft Bot Framework and Python, implementing REST-based message routing for automated responses.',
-      technologies: ['Python', 'Bot Framework', 'REST API', 'Anaconda', 'Git'],
+      description: 'Developed distributed Java Spring Boot microservices integrated with PostgreSQL and Apache Kafka to validate payment transactions and update ledgers across high-volume financial operations.',
+      technologies: ['Java', 'Spring Boot', 'Kafka', 'PostgreSQL', 'Docker', 'AWS'],
     },
     {
-      title: 'Python Tutor Bot',
-      subtitle: 'Retrieval Augmented Learning',
+      title: 'Cloud-Native Vendor Procurement Platform',
+      subtitle: 'Enterprise Workflow Solutions',
       image: '/python_tutor_project.png',
-      description: 'Built a RAG tutoring assistant using GPT-4 and LangChain, leveraging vector embeddings for contextual programming explanations.',
-      technologies: ['Python', 'GPT-4', 'LangChain', 'LlamaIndex', 'Gradio'],
+      description: 'Built procurement workflow modules using Java, Spring Boot, and PostgreSQL with React-based dynamic interfaces for vendor onboarding and purchase order management.',
+      technologies: ['Java', 'Spring Boot', 'React', 'Kubernetes', 'Terraform', 'GCP'],
     }
   ];
 

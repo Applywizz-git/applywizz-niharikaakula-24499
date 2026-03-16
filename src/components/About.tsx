@@ -4,15 +4,15 @@ import { Layers, BarChart2, Users, ClipboardCheck } from 'lucide-react';
 const About = () => {
   const stats = [
     { value: '5+', label: 'Years Experience' },
-    { value: '60+', label: 'Pipelines Automated' },
-    { value: '45%', label: 'Deployment Speedup' },
+    { value: '30%', label: 'Processing Speedup' },
+    { value: '5M+', label: 'Daily Transactions' },
   ];
 
   const highlights = [
-    { icon: Layers, title: 'Cloud Engineering', description: 'Expertise in AWS and Azure cloud data platforms and distributed ETL/ELT pipelines.' },
-    { icon: BarChart2, title: 'Lakehouse Architecture', description: 'Implementing Apache Iceberg and Medallion architectures for ACID transactions.' },
-    { icon: Users, title: 'Orchestration', description: 'Developing workflows using Apache Airflow and Azure Data Factory at scale.' },
-    { icon: ClipboardCheck, title: 'DevOps & DataOps', description: 'Standardizing infrastructure using Terraform, Docker, and CI/CD pipelines.' },
+    { icon: Layers, title: 'Full Stack Engineering', description: 'Building full-stack applications with Java, Spring Boot, React, and Angular.' },
+    { icon: BarChart2, title: 'Microservices Arch', description: 'Designing versioned REST and GraphQL APIs using Spring MVC and Spring Security.' },
+    { icon: Users, title: 'Event-Driven Systems', description: 'Implementing distributed systems using Apache Kafka and RabbitMQ for high volume.' },
+    { icon: ClipboardCheck, title: 'Cloud-Native DevOps', description: 'Deploying services on AWS and GCP using Docker, Kubernetes, and CI/CD pipelines.' },
   ];
 
   return (
@@ -66,14 +66,15 @@ const About = () => {
             className="space-y-10"
           >
             <h3 className="text-4xl md:text-5xl font-heading text-foreground leading-tight tracking-tight">
-              Designing Scalable Data <br />
-              <span className="text-accent font-serif italic">Platforms and Pipelines.</span>
+              Engineering Distributed <br />
+              <span className="text-accent font-serif italic">Microservices and Cloud Platforms.</span>
             </h3>
             <p className="text-2xl leading-relaxed text-muted-foreground font-light">
-              Cloud Data Engineer with 5+ years of experience designing scalable 
-              <span className="text-foreground font-medium"> AWS and Azure</span> cloud platforms and building distributed ETL pipelines.
+              Java Full Stack Software Engineer with 5+ years of experience designing scalable 
+              <span className="text-foreground font-medium"> FinTech and Enterprise</span> platforms using Spring Boot and cloud-native architectures.
             </p>
           </motion.div>
+
 
           <div className="grid sm:grid-cols-2 gap-8">
             {highlights.map((item, index) => (
